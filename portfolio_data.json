@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "騰訊控股 (0700.HK)",
+        "category": "股票",
+        "risk": "High",
+        "currency": "HKD",
+        "cost_orig": 150000,
+        "current_orig": 190000,
+        "details": "持有 500 股 | 買入價: 300 | 現價: 380"
+    },
+    {
+        "id": 2,
+        "name": "美國國債 10Y",
+        "category": "債券",
+        "risk": "Low",
+        "currency": "USD",
+        "cost_orig": 9800.0,
+        "current_orig": 10200.0,
+        "details": "面值 10k USD | 到期 2030"
+    },
+    {
+        "id": 3,
+        "name": "貝萊德環球資產配置基金",
+        "category": "基金",
+        "risk": "Medium",
+        "currency": "USD",
+        "cost_orig": 5000,
+        "current_orig": 5400,
+        "details": "持有 100 單位 | 買入淨值 50"
+    },
+    {
+        "id": 4,
+        "name": "台積電 (2330.TW)",
+        "category": "股票",
+        "risk": "High",
+        "currency": "TWD",
+        "cost_orig": 800000,
+        "current_orig": 950000,
+        "details": "持有 1000 股 | 買入價: 800"
+    },
+    {
+        "id": 5,
+        "name": "高息定存",
+        "category": "現金與其他",
+        "risk": "Low",
+        "currency": "HKD",
+        "cost_orig": 200000,
+        "current_orig": 208000,
+        "details": "年利率 4% | 渣打銀行"
+    }
+]

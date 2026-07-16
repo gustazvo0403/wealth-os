@@ -1,0 +1,4 @@
+pandas==3.0.2
+pandas-ta-openbb==0.4.24
+plotly==6.7.0
+streamlit==1.57.0
